@@ -1,0 +1,28 @@
+{
+  "name": "blibliapi",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+  "express": "^4.18.2", 
+  "pg": "^8.11.3", 
+  "dotenv": "^16.3.1",
+  "cors": "^2.8.5" 
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gabrielalisbeth93-cmd/bibliAPI.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gabrielalisbeth93-cmd/bibliAPI/issues"
+  },
+  "homepage": "https://github.com/gabrielalisbeth93-cmd/bibliAPI#readme"
+}
